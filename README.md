@@ -34,7 +34,6 @@ simonSays-game/
 ├─ style.css
 ├─ script.js
 ├─ README.md
-└─ preview.png
 
 ---
 
