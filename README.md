@@ -5,6 +5,11 @@ Test your memory by repeating sequences of colors before time runs out! This pro
 
 ---
 
+## 🔗 Live Demo
+Check out the game live here: [Simon Says Game](https://piyanshiparmar.github.io/simonSays-game/)
+
+---
+
 ## ✨ Features
 - 🟢 **Interactive Gameplay** – Repeat the color sequence correctly to progress.  
 - ⏳ **Countdown Timer** – Each level has a decreasing time limit to increase difficulty.  
@@ -22,3 +27,18 @@ Test your memory by repeating sequences of colors before time runs out! This pro
 - **JavaScript (Vanilla)** – Core game logic, timers, user interaction, and state management  
 
 ---
+
+## 📁 Project Structure
+simonSays-game/
+├─ index.html
+├─ style.css
+├─ script.js
+├─ README.md
+└─ preview.png
+
+---
+
+## 🚀 How to Play Locally
+1. Clone the repo:
+```bash
+git clone https://github.com/piyanshiParmar/simonSays-game.git
